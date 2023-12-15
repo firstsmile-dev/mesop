@@ -1,6 +1,5 @@
 import {ChangeDetectionStrategy, Component, Input} from '@angular/core';
 import {
-  Click,
   Key,
   Type,
   UserEvent,
