@@ -6,7 +6,7 @@ package(
 
 filegroup(
     name = "examples_files",
-    srcs = glob(["*.py"]),
+    srcs = glob(["**/*.py"]),
 )
 
 py_library(
@@ -14,5 +14,6 @@ py_library(
     srcs = glob(["*.py"]),
     deps = [
         "//mesop",
+        "//mesop/examples/shared",
     ],
 )
