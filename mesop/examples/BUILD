@@ -14,6 +14,7 @@ py_library(
     srcs = glob(["*.py"]),
     deps = [
         "//mesop",
+        "//mesop/examples/docs",
         "//mesop/examples/shared",
     ],
 )
