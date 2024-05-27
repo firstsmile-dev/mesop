@@ -1,6 +1,5 @@
 default-src 'self'
 font-src fonts.gstatic.com
-frame-ancestors 'self' https:
 frame-src 'self' https:
 img-src 'self' data: https: http:
 media-src 'self' data: https:
@@ -9,3 +8,4 @@ style-src-attr 'unsafe-inline'
 script-src 'self' 'nonce-{{NONCE}}'
 trusted-types angular angular#unsafe-bypass
 require-trusted-types-for 'script'
+frame-ancestors 'self'
